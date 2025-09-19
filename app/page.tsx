@@ -1,3 +1,5 @@
+import About from "@/components/About";
+import CockTails from "@/components/CockTails";
 import Hero from "@/components/Hero";
 import Nav from "@/components/Nav";
 
@@ -6,7 +8,8 @@ export default function Home() {
    <div>
 <Nav/>
 <Hero/>
-<div className="h-dvh bg-black"/>
+<CockTails/>
+<About/>
    </div>
   );
 }
